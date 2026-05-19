@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/futon-haus-website/_next/static/chunks/0_82wb8p1bw03.js","/futon-haus-website/_next/static/chunks/0d3shmwh5_nmn.js"],""]
+3:I[97367,["/futon-haus-website/_next/static/chunks/0_82wb8p1bw03.js","/futon-haus-website/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto w-full max-w-4xl px-4 py-24 text-center md:px-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-[0.1em] text-accent","children":"Seite nicht gefunden"}],["$","h1",null,{"className":"mt-4 font-serif text-4xl text-ink md:text-5xl","children":"Diese Seite gibt es hier nicht mehr."}],["$","p",null,{"className":"mt-5 text-muted","children":"Wir haben die Struktur modernisiert. Über die Startseite gelangen Sie schnell ans Ziel."}],["$","$L2",null,{"href":"/","className":"mt-8 inline-flex rounded-full bg-accent px-6 py-3 text-sm font-semibold text-paper","children":"Zur Startseite"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZMh9YJSVvlLQwc8yBL0OJ"}
+5:null
